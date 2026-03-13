@@ -1,0 +1,10 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/">
+        <file alias="themes/dark.qss">themes/dark.qss</file>
+        <file alias="themes/light.qss">themes/light.qss</file>
+    </qresource>
+    <qresource prefix="/">
+        <file alias="sql/schema.sql">../sql/schema.sql</file>
+    </qresource>
+</RCC>
